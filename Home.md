@@ -1,5 +1,5 @@
 ## About
-We began [TMDC](https://themoderndatacompany.com/) because we have a passion for solving data-oriented problems. However, we also understand that data is people-centric. In the fast-paced technological world, businesses all too easily forget that technology has been created by human beings for other human beings. As such, Rubik has a two-fold mission:
+We began [TMDC](https://themoderndatacompany.com/) because we have a passion for solving data-oriented problems. However, we also understand that data is people-centric. In the fast-paced technological world, businesses all too easily forget that technology has been created by human beings for other human beings. As such, TMDC has a two-fold mission:
 
 - Help transform our client enterprises by providing widespread access to the data needed throughout their entire organization where stakeholders can quickly and easily extract actionable insights.
 - Construct a people-centric team that possesses a combination of both hard and soft skills along with our core principles: humbleness, transparency, accountability, and empathy.  
