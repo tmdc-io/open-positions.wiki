@@ -15,7 +15,7 @@ As a member of our engineering team, here is what we’ll be looking for you to 
 - Basic Understanding of agile development methods including core values, guiding principles, and key agile practices
 - Basic Understanding of the theory and application of Continuous Integration/Delivery
 - Work collaboratively with others to achieve goals; be a persistent, creative problem ­solver; remain cool and effective in a crisis
-- Alignment with the Rubik’s core values – humility, transparency, accountability, and empathy
+- Alignment with the TMDC's core values – humility, transparency, accountability, and empathy
  
 ## Responsibility 
 Here’s what you’ll do –
