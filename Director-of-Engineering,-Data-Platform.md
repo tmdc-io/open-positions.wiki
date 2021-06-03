@@ -14,7 +14,7 @@ As a leader of our engineering team, here is what we’ll be looking for you to 
 - Understanding of the theory and application of Continuous Integration/Delivery
 Strong stakeholder management and interaction experience at different levels
 - Modern performance/team management practices to keep the team motivated and aligned with company goals
-- An alignment with the Rubik’s core values – humility, transparency, accountability and empathy
+- An alignment with the TMDC's core values – humility, transparency, accountability and empathy
  
 ## Responsibility 
 > Here’s what you’ll do –
