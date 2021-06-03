@@ -28,4 +28,4 @@ We began [TMDC](https://themoderndatacompany.com/) because we have a passion for
 - [Full Stack Developer](https://github.com/tmdc-io/open-positions/wiki/Full-Stack-Developer)
 ## How to Apply?
 
-Send us a note on careers@rubik.ai with your latest resume.  
+Send us a note on careers@tmdc.io with your latest resume.  
