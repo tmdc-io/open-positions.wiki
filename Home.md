@@ -5,7 +5,7 @@ We began [TMDC](https://themoderndatacompany.com/) because we have a passion for
 - Construct a people-centric team that possesses a combination of both hard and soft skills along with our core principles: humbleness, transparency, accountability, and empathy.  
 
 ## What We Offer
-[TMDC](https://themoderndatacompany.com/) offers a highly competitive compensation and benefits package including medical, health, and fitness incentives, generous PTO and holidays, and a casual fun work environment. At Rubik, we don't just accept difference - we celebrate it, we support it, and we count on it to benefit of our team, our products, and our community.
+[TMDC](https://themoderndatacompany.com/) offers a highly competitive compensation and benefits package including medical, health, and fitness incentives, generous PTO and holidays, and a casual fun work environment. At TMDC, we don't just accept difference - we celebrate it, we support it, and we count on it to benefit of our team, our products, and our community.
 
 > [TMDC](https://themoderndatacompany.com/) is proud to be an equal opportunity workplace.
 
