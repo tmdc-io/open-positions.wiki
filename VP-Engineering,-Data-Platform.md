@@ -31,8 +31,12 @@ Strong stakeholder management and interaction experience at different levels
 - You have hands-on experience with the right technologies needed to be successful in this role – Apache Spark, Kafka, Hadoop, Kubernetes, R, Python, etc.
 You will also spend a good amount of time with our engineering team based in Indore
 
-## Location
-- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)
+## Location 
+
+- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)  
+
+- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India) 
+- Open for Remote full-time role.
 
 ## How to Apply? 
 Send us a note on [careers@tmdc.io](mailto:careers@tmdc.io?subject=Application:%20Lead%20Engineer) with your latest resume. 
