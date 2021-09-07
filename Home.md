@@ -9,23 +9,3 @@ We began [TMDC](https://themoderndatacompany.com/) because we have a passion for
 
 > [TMDC](https://themoderndatacompany.com/) is proud to be an equal opportunity workplace.
 
-## Current Openings
-
-### Hyderabad, India
-- [Director of Engineering, Data Platform](https://github.com/tmdc-io/open-positions/wiki/Director-of-Engineering,-Data-Platform)
-- [Data Engineer](https://github.com/tmdc-io/open-positions/wiki/Data-Engineer)
-- [Data Architect/Analyst](https://github.com/tmdc-io/open-positions/wiki/Data-Architect-or-Analyst)
-- [Technical Writer](https://github.com/tmdc-io/open-positions/wiki/Technical-Writer)
-- [Python Developer](https://github.com/tmdc-io/open-positions/wiki/Python-Developer)
-- [Java Developer](https://github.com/tmdc-io/open-positions/wiki/Java-Developer)
-- [Full Stack Developer](https://github.com/tmdc-io/open-positions/wiki/Full-Stack-Developer)
-### Indore, India
-- [Data Engineer](https://github.com/tmdc-io/open-positions/wiki/Data-Engineer)
-- [Data Architect/Analyst](https://github.com/tmdc-io/open-positions/wiki/Data-Architect-or-Analyst)
-- [UI Developer](https://github.com/tmdc-io/open-positions/wiki/UI--Developer)
-- [Python Developer](https://github.com/tmdc-io/open-positions/wiki/Python-Developer)
-- [Java Developer](https://github.com/tmdc-io/open-positions/wiki/Java-Developer)
-- [Full Stack Developer](https://github.com/tmdc-io/open-positions/wiki/Full-Stack-Developer)
-## How to Apply?
-
-Send us a note on careers@tmdc.io with your latest resume.  
