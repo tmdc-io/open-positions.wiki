@@ -31,8 +31,12 @@ We are looking for a great UI lead developer who is proficient with React.js. Yo
 - Should be a Team player.
 
 
-## Location
-- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)
+## Location 
+
+- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)  
+
+- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India) 
+- Open for Remote full-time role.
 
 ## How to Apply? 
 Send us a note on [careers@tmdc.io](mailto:careers@tmdc.io?subject=Application:%20Data%20Architect%20Analyst) with your latest resume. 
