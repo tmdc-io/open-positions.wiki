@@ -1,6 +1,6 @@
 [< Back](https://github.com/tmdc-io/open-positions/wiki)
 
-We are looking for a great UI developer who is proficient with React.js. Your primary focus will be on developing user interface components and implementing them following well-known React.js workflows (such as Flux or Redux). You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem solving, sophisticated design, and product quality is important. 
+We are looking for a great UI lead developer who is proficient with React.js. Your primary focus will be on developing user interface components and implementing them following well-known React.js workflows (such as Flux or Redux). You will ensure that these components and the overall application are robust and easy to maintain. You will coordinate with the rest of the team working on different layers of the infrastructure. Therefore, a commitment to collaborative problem solving, sophisticated design, and product quality is important. 
 
 
 ## Responsibilities
@@ -8,7 +8,7 @@ We are looking for a great UI developer who is proficient with React.js. Your pr
 - Building reusable components and front-end libraries for future use 
 - Translating designs and wireframes into high-quality code 
 - Optimizing components for maximum performance across a vast array of web-capable devices and browsers 
-- Collaborate with Product and Engineering team to solve any challenge arising at any stage 
+- Collaborate with the Product and Engineering team to solve any challenge arising at any stage 
 
 ## Requirements
 
