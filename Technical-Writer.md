@@ -28,6 +28,12 @@ The Technical Writer will be a part of a product development team. The Technical
 - Able to follow instructions and to oversee or modify a schedule of tasks with minimal supervision
 - Excellent judgment, time management and decision-making skills
 - Must be able to provide writing samples
+## Location 
+
+- [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)  
+
+- [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India) 
+- Open for Remote full-time role.
 
 ## How to Apply? 
 Send us a note on [careers@tmdc.io](mailto:careers@tmdc.io?subject=Application:%20Technical%20Writer) with your latest resume. 
