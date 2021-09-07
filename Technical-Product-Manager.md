@@ -27,6 +27,7 @@ We are looking for a PM who will be focused on the more technical aspects of the
 - [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India)  
 
 - [Hyderabad](https://en.wikipedia.org/wiki/Hyderabad), [Telangana](https://en.wikipedia.org/wiki/Telangana), [India](https://en.wikipedia.org/wiki/India) 
+- Open for Remote full-time role.
 
   
 
