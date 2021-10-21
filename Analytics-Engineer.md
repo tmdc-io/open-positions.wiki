@@ -8,18 +8,13 @@ The Data Analyst would provide technical expertise in needs identification, data
 
  
 ## Responsibility 
+
 - Provide a consultative approach with business users, asking questions to understand the business need and deriving the data flow, conceptual, logical, and physical data models based on those needs. Perform data analysis to validate data models and to confirm the ability to meet business needs. 
-
 - Assist with and support setting the data architecture direction, ensuring data architecture deliverables are developed, ensuring compliance to standards and guidelines, implementing the data architecture, and supporting technical developers at a project or business unit level 
-
 - Coordinate and consult with the Data Architect, project manager, client business staff, client technical staff and project developers in data architecture best practices and anything else that is data related at the project or business unit levels 
-
 - Work closely with Business Analysts and Solution Architects to design the data model satisfying the business needs and adhering to Enterprise Architecture 
-
 - Coordinate with Data Architects, Program Managers and participate in recurring meetings 
-
 - Help and mentor team members to understand the data model and subject areas 
-
 - Ensure that the team adheres to best practices and guidelines 
 
 ## Requirements
@@ -28,10 +23,9 @@ The Data Analyst would provide technical expertise in needs identification, data
 - Knowledge of data modeling tools (examples: ERwin, ER/Studio, PowerDesigner, etc.) 
 - Understanding of major database platforms (e.g, Oracle, SQL Server, Teradata, etc.) 
 - Understanding of major Data Architecture philosophies (Dimensional, ODS, Data Vault, etc.) 
-- Understanding of modern data warehouse capabilities and technologies such as real-time, cloud, Big Data 
-- Experience in requirements gathering 
-- Experience in working with globally diverse teams 
+- Understanding of modern data warehouse capabilities and technologies such as real-time, cloud, Big Data. 
 - Knowledge of data warehousing tools such as Informatica, Datastage, SSIS etc. 
+- Should be able to work with globally diverse teams.  
 
 ## Location
 - [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
