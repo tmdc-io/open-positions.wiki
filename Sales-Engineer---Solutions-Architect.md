@@ -15,6 +15,7 @@ In this hybrid role, you will act as both Sales Engineer and Solutions Architect
 - Discuss pricing with customers and offering them available deals 
 - Plan deliveries and installations 
 - Liaise for customers who need help troubleshooting issues with the new technology 
+
 -- As Solutions Architect: 
 - Ability to consider system requirements to ensure the hardware can handle the software and drivers 
 - Develop and test prototypes of software and application solutions 
