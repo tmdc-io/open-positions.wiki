@@ -30,16 +30,11 @@ As TAM, you will work with clients to build strong relationships and ensure cust
 - Experience in managing multiple stakeholders and projects   
 - A listener who is customer-oriented and attentive to their needs 
 - Critical thinker and problem-solving skills 
-
-Team player 
-
-Good time-management skills 
-
-Great interpersonal and communication skills 
-
-Experience and strong knowledge in Microsoft Office 
-
-Experience in using software for sales such as Salesforce   
+- Team player 
+- Good time-management skills
+- Great interpersonal and communication skills 
+- Experience and strong knowledge in Microsoft Office 
+- Experience in using software for sales such as Salesforce   
 
 ## Location
 - [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
