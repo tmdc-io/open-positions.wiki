@@ -18,9 +18,8 @@ As a member of our engineering team, here is what we’ll be looking for you to 
 - Alignment with the TMDC's core values – humility, transparency, accountability, and empathy
  
 ## Responsibility 
-Here’s what you’ll do –
 
-- Develop software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle
+
 - Determine operational feasibility by evaluating analysis, problem definition, requirements, solution development, and proposed solutions
 - Document and demonstrate solutions by developing the documentation, flowcharts, layouts, diagrams, charts, code comments, and clear code
 - Support and develop software engineers by providing advice, coaching and educational opportunities; mentor junior and mid-level engineers
@@ -31,15 +30,16 @@ Here’s what you’ll do –
 - Update job knowledge by studying state-of-the-art development tools, programming techniques, and computing equipment; participating in educational opportunities; reading professional publications; maintaining personal networks; participating in professional organizations
 
 ## Requirements
+- Experience of relational databases (e.g. PostgreSQL, MySQL) and NoSQL databases (e.g. Redshift, Bigquery, Cassandra, etc).
+- Big data experience with Distributed systems such as Hadoop, Hive, Spark, Kafka, Vertica is preferred.
+- Knowledge of one or more programming languages like Java, Scala, Python.
+- Familiarity with Docker, Kubernetes, Azure Data lake/Blob storage, AWS S3, Google cloud storage, etc.
+- Develop software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle
 - BS/MS in computer science or a related field, with at least 3 years of relevant data engineering exposure
 - Exposure in all areas of Software Development: including designing, coding, testing, debugging, configuring, and documenting software
-- Experience of developing for multi-tenant environments
+- Experience in development for multi-tenant environments
 - Good Functional and OOP Design and programming skills
 - Experience using system monitoring tools (e.g. New Relic, Datadog) and automated testing frameworks
-- Knowledge of programming languages, e.g. Java, Python, Golang
-- Knowledge of relational databases (e.g. PostgreSQL, MySQL) and NoSQL databases (e.g. MongoDB, Redis, Cassandra)
-- Knowledge of streaming ecosystem, e.g. Apache Spark, Kafka, Beam etc.
-- Familiarity with Hadoop ecosystem, e.g. HDFS, Hive, HBase etc.
 - Familiarity with Cloud ecosystem, e.g. Azure, AWS, Google Cloud
 - Familiarity with various operating systems (Linux, Mac OS, Windows)
 
