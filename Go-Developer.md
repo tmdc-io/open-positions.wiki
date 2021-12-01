@@ -14,14 +14,15 @@ You will be part of a talented software team that works on mission-critical appl
 
 - Degree in Computer Science. 
 - Strong knowledge of Go programming language, paradigms, constructs, and idioms. 
+- Work with modern tools including Jira, Slack, GitHub, Google Docs.
+- Experience in Kubernetes, Docker.
+- Must have good experience working on Microservices.
 - Knowledge of common Go routine and channel patterns. 
-- Experience with the full site of Go frameworks and tools, including: 
+- Experience with the full site of Go frameworks and tools.
 - Dependency management tools such as Godep, Sltr, etc. 
-- Go’s templating language 
 - Go’s code generation tools, such as Stringer(X) 
 - Popular Go web frameworks, such as Revel, GIN 
 - Router packages, such as Gorilla Mux 
-- Design Pattern. 
 - Ability to write clean and effective Godoc comments. 
 - Familiarity with code versioning tools (such as Git, SVN, and Mercurial). 
 - Proficient with testing viz. Unit testing, Integration testing. 
