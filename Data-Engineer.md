@@ -2,7 +2,7 @@
 
 We are looking for _multiple_ Data Engineers with experience in building high-performing, scalable, enterprise-grade data processing pipelines.
 
-You will be part of a talented software team that works on mission-critical applications. Data Engineer roles and responsibilities include managing Java application development while providing expertise in the full software development lifecycle, from concept and design to testing.
+You will be part of a talented software team that works on mission-critical applications. Data Engineer roles and responsibilities include managing application development while providing expertise in the full software development lifecycle, from concept and design to testing.
 
 ## Role
 As a member of our engineering team, here is what we’ll be looking for you to bring –
