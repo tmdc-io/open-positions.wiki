@@ -5,13 +5,13 @@
 ## Responsibility 
 
 - Act as a liaison b/w client and customer success team
-- Schedule client calls and invite all necessary stakeholders.
-- Attend Client calls. Prepare minutes and update project related documents like roadmaps, project plans, reports, and dashboards
-- Resolve dependencies by getting documents/information from clie> nts
-- Track Key milestones, deliverables and keep the clients informed of the progress at regular intervals
+  - Schedule client calls and invite all necessary stakeholders.
+  - Attend Client calls. Prepare minutes and update project related documents like roadmaps, project plans, reports, and dashboards
+  - Resolve dependencies by getting documents/information from clie> nts
+  - Track Key milestones, deliverables and keep the clients informed of the progress at regular intervals
 - Collect, define, and document client requirements.
-- Translate the requirements into actionable tasks, and complete/delegate as required
-- Ability to articulate requirements in an understandable format for development, implementation, testing, and release.
+  - Translate the requirements into actionable tasks, and complete/delegate as required
+  - Ability to articulate requirements in an understandable format for development, implementation, testing, and release.
 - Interact extensively with Engineering, Product, Customer Success, Sales, and other members of cross-functional teams.
 - Work closely with program managers and manage entire project life cycle scoping, problem structuring / hypotheses definition, storyboarding, project - - delivery, communication, project closure, knowledge management.
 
