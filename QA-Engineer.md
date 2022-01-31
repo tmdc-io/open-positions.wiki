@@ -5,6 +5,7 @@ QA Engineers who can manage end-to-end testing initiatives throughout the entire
 
  
 ## Responsibility 
+
 - Develop 	test scripts, test conditions, input test data, and expected results for one or more test plans, including component, product, performance, user acceptance and technical architecture tests
 - Follow the defined testing standards and procedures for testing projects
 - Execute test scripts and validate product fixes	
@@ -21,6 +22,13 @@ QA Engineers who can manage end-to-end testing initiatives throughout the entire
 
 
 ## Requirements
+
+- Good knowledge of SQL
+- Experience with Web-Services Testing	
+- Experience in using automation tools for testing.	
+- Exposure to developing automation tests	
+- Hands-on experience on Jira tool	
+- Experience in designing and running stress, load, scalability, security and performance tests on web, mobile applications and backend systems
 - 2 to 4 years’ experience in manual and automation testing 		
 - Strong troubleshooting and debugging skills
 - Excellent verbal and written communication skills – Able to present information, status, and issues in a clear and concise manner
@@ -31,18 +39,10 @@ QA Engineers who can manage end-to-end testing initiatives throughout the entire
 - Self-motivated and able to work independently or collaborative environment.	
 - Judgment skills are needed to assess high-risk areas of an application on which to focus testing efforts when time is limited.
 
-## Technical Skills
-- Good knowledge of SQL
-- Experience with Web-Services Testing	
-- Experience in using automation tools for testing.	
-- Exposure to developing automation tests	
-- Hands-on experience on Jira tool	
-- Experience in designing and running stress, load, scalability, security and performance tests on web, mobile applications and backend systems
-
- 
 
 ## Location
 - [Indore](https://en.wikipedia.org/wiki/Indore), [Madhya Pradesh](https://en.wikipedia.org/wiki/Madhya_Pradesh), [India](https://en.wikipedia.org/wiki/India) 
+
 
 ## How to Apply? 
 Send us a note on [careers@tmdc.io](mailto:careers@tmdc.io?subject=Application:%20Data%20Engineer) with your latest resume. 
