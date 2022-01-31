@@ -1,5 +1,6 @@
 [< Back](https://github.com/tmdc-io/open-positions/wiki)
 
+A Customer Success Associate Project Manager/Executive develops and maintains long-term business relationships by serving as an internal advocate and client liaison. Typically a “people person,” by nature and have a hybrid of soft and hard skills required to master technology and manage customer relationships. He will be driven to uncover the root cause of a problem, quickly analyse potential solutions, and make clear and informed recommendations. The best Customer Success Associate Project Manager/Executive demonstrate superb communication, organization, and time management skills, and are able to effectively handle a number of diverse and complex problems at the same time.
 
  
 ## Responsibility 
