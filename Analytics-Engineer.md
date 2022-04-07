@@ -1,7 +1,7 @@
 [< Back](https://github.com/tmdc-io/open-positions/wiki)
 
  
-The Data Analyst would provide technical expertise in needs identification, data modeling, data movement, and transformation mapping (source to target), automation and testing strategies, translating business needs into technical solutions with adherence to established data guidelines and approaches from a business unit or project perspective.
+The Analytics Engineer would provide technical expertise in needs identification, data modeling, data movement, and transformation mapping (source to target), automation and testing strategies, translating business needs into technical solutions with adherence to established data guidelines and approaches from a business unit or project perspective.
 - Understands and leverages best-fit technologies (e.g., traditional star schema structures, cloud, Hadoop, NoSQL, etc.) and approaches to address business and environmental challenges
 - Provides data understanding and coordinates data-related activities with other data management groups such as master data management, data governance, and metadata management.
 - Actively participates with other consultants in problem-solving and approach development.
