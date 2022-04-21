@@ -2,7 +2,7 @@
 
 We are looking for a DevOps Engineer to help us build functional systems that improve customer experience. 
 
-DevOps Engineer responsibilities include deploying product updates, identifying production issues and implementing integrations that meet customer needs. If you have a solid background in software engineering and are familiar with Ruby or Python, we’d like to meet you.  
+DevOps Engineer responsibilities include deploying product updates, identifying production issues and implementing integrations that meet customer needs. Ultimately, you will execute and automate operational processes fast, accurately and securely.  
 
 ## Roles & Responsibilities 
  
