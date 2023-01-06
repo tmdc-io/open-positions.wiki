@@ -7,7 +7,7 @@ You will be part of a talented software team that works on mission-critical appl
  
 ## Roles & Responsibilities
 
-- designing, developing and delivering high-volume, low-latency applications for mission-critical systems.
+- Designing, developing and delivering high-volume, low-latency applications for mission-critical systems.
 - Contribute to all phases of the development lifecycle
 - Write well designed, testable, efficient code
 - Ensure designs are in compliance with specifications
