@@ -4,12 +4,12 @@ An Associate Product Manager is a professional who owns the “HOW” of a produ
 
 ## Responsibility 
 
--	Evaluating competitors and the market for capability-oriented and emerging development and technology trends.
--	Leverage the latest technological developments to improve products.
--	Prioritizing what to work on from the backlog.
--	Working closely with technical teams, aligning team members with the product vision.
--	Writing technical specs of the product.
--	Showcase the usability of the product.
+- Evaluating competitors and the market for capability-oriented and emerging development and technology trends.
+- Leverage the latest technological developments to improve products.
+- Prioritizing what to work on from the backlog.
+- Working closely with technical teams, aligning team members with the product vision.
+- Writing technical specs of the product.
+- Showcase the usability of the product.
 
 ## Requirements
 
