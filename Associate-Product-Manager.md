@@ -15,29 +15,29 @@ An Associate Product Manager is a professional who owns the “HOW” of a produ
 
 -	Puts Engineering at the heart
 
-•	Likes to research the latest engineering developments and identify ways to leverage them to power products.
-•	Brainstorm around the latest architectures, technology, and solutions.
-•	Present engineering problems/constraints to the stakeholders
+- Likes to research the latest engineering developments and identify ways to leverage them to power products.
+- Brainstorm around the latest architectures, technology, and solutions.
+- Present engineering problems/constraints to the stakeholders
 
 -	Thinks from a Product Mindset
 
-•	Who likes to build future-proof products that can be used at scale?
-•	Understands user empathy and advocate it among developers, so they develop customer-centric solutions.
-•	Should be able to crystallize problem statements while outlining business impacts.
+- Who likes to build future-proof products that can be used at scale?
+- Understands user empathy and advocate it among developers, so they develop customer-centric solutions.
+- Should be able to crystallize problem statements while outlining business impacts.
 
 -	Is a good storyteller with effective communication and presentation skills
 
-•	Should be able to present engineering POV with facts and numbers weaved with good storytelling.
-•	Crisp and apt in communication to get quick buy-in from the stakeholders.
-•	Understands Data Industry and its ecosystem
-•	Should be aware of the latest Cloud, Data, and Software technologies.
-•	Data industry landscape and the hot data problem statement the world is trying to solve.
+- Should be able to present engineering POV with facts and numbers weaved with good storytelling.
+- Crisp and apt in communication to get quick buy-in from the stakeholders.
+- Understands Data Industry and its ecosystem
+- Should be aware of the latest Cloud, Data, and Software technologies.
+- Data industry landscape and the hot data problem statement the world is trying to solve.
 
 -	Is a Leader with great Execution Sense
 
-•	Should have previously led a technical product/project with complete ownership.
-•	Reinforce vision among the team members.
-•	Enable team members to develop smoothly by removing communication and knowledge silos and reducing dependencies.
+- Should have previously led a technical product/project with complete ownership.
+- Reinforce vision among the team members.
+- Enable team members to develop smoothly by removing communication and knowledge silos and reducing dependencies.
 
 ## Location
 
